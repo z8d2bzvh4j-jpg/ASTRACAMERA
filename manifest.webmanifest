@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "ASTRA CAMERA — iOS Edition",
+  "short_name": "ASTRA CAM",
+  "description": "Kamera web bergaya iOS dengan efek foto, video, dan galeri lokal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
